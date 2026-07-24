@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sasafutbol.yonetim",
+      "sha256_cert_fingerprints": [
+        "AB:62:02:64:B4:20:A9:77:B8:73:31:A4:4C:3D:3C:88:AF:5B:5D:EA:81:0D:25:28:01:38:ED:C9:B1:93:B1:94"
+      ]
+    }
+  }
+]
