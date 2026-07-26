@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.sasafutbol.yonetim",
       "sha256_cert_fingerprints": [
-        "AB:62:02:64:B4:20:A9:77:B8:73:31:A4:4C:3D:3C:88:AF:5B:5D:EA:81:0D:25:28:01:38:ED:C9:B1:93:B1:94"
+        "AB:62:02:64:B4:20:A9:77:B8:73:31:A4:4C:3D:3C:88:AF:5B:5D:EA:81:0D:25:28:01:38:ED:C9:B1:93:B1:94",
+        "60:F0:22:4B:93:3A:67:58:8E:9E:60:8C:BF:93:70:A6:F8:4A:30:A8:DE:47:0F:A0:24:1A:B7:55:BB:11:F6:44"
       ]
     }
   }
